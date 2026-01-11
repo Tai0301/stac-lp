@@ -1,0 +1,459 @@
+<!-- =======================================================
+  STAC LP - WordPress.com Supported Tags Only
+  (NO script/style/canvas/button)
+======================================================= -->
+
+<div
+  id="stac-force-wrapper"
+  style="
+    position: fixed;
+    top: 0; left: 0;
+    width: 100vw; height: 100vh;
+    z-index: 2147483647;
+    overflow-x: hidden;
+    overflow-y: auto;
+    margin: 0; padding: 0;
+    color: #111827;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans JP', 'Hiragino Sans', 'Helvetica', Arial, sans-serif;
+    background:
+      radial-gradient(900px 600px at 15% 10%, rgba(255, 61, 0, 0.16), transparent 60%),
+      radial-gradient(900px 600px at 80% 20%, rgba(0, 68, 255, 0.14), transparent 60%),
+      radial-gradient(900px 600px at 40% 85%, rgba(204, 255, 0, 0.12), transparent 62%),
+      linear-gradient(180deg, #F7F7F7 0%, #EFEFEF 100%);
+  "
+>
+  <!-- Grainy layer (inline only) -->
+  <div
+    style="
+      position: fixed; inset: 0;
+      pointer-events: none;
+      opacity: 0.14;
+      mix-blend-mode: multiply;
+      background-image: url('data:image/svg+xml,%3Csvg viewBox=%220 0 200 200%22 xmlns=%22http://www.w3.org/2000/svg%22%3E%3Cfilter id=%22n%22%3E%3CfeTurbulence type=%22fractalNoise%22 baseFrequency=%220.65%22 numOctaves=%223%22 stitchTiles=%22stitch%22/%3E%3C/filter%3E%3Crect width=%22100%25%22 height=%22100%25%22 filter=%22url(%23n)%22 opacity=%220.55%22/%3E%3C/svg%3E');
+      background-size: 200px 200px;
+    "
+  ></div>
+
+  <!-- Top UI -->
+  <nav
+    style="
+      position: sticky; top: 0;
+      z-index: 50;
+      padding: 16px;
+      background: rgba(255,255,255,0.82);
+      border-bottom: 4px solid #000;
+      backdrop-filter: blur(0px);
+    "
+  >
+    <div style="max-width: 1120px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 12px;">
+      <!-- Brand -->
+      <a href="#top" style="text-decoration:none; color:#111827; display:flex; align-items:center; gap:12px;">
+        <div
+          style="
+            width: 42px; height: 42px;
+            border: 4px solid #000;
+            background: #fff;
+            display: flex; align-items: center; justify-content: center;
+            box-shadow: 5px 5px 0px 0px #000;
+          "
+        >
+          <img
+            src="STAC_LOGO_URL_HERE"
+            alt="STAC"
+            style="width: 28px; height: 28px; object-fit: contain;"
+          >
+        </div>
+        <div>
+          <div style="font-weight: 900; font-size: 20px; letter-spacing: -0.02em; line-height: 1;">STAC</div>
+          <div style="font-weight: 700; font-size: 12px; opacity: 0.75; line-height: 1.2;">Student Taking Action Community</div>
+        </div>
+      </a>
+
+      <!-- Quick anchors -->
+      <div style="display:flex; align-items:center; gap:10px; flex-wrap: wrap; justify-content: flex-end;">
+        <a href="#student" style="text-decoration:none; font-weight:900; padding:10px 14px; border:4px solid #000; background:#FF3D00; color:#fff; box-shadow:5px 5px 0px 0px #000;">
+          STUDENT
+        </a>
+        <a href="#company" style="text-decoration:none; font-weight:900; padding:10px 14px; border:4px solid #000; background:#0044FF; color:#fff; box-shadow:5px 5px 0px 0px #000;">
+          COMPANY
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <div id="top" style="max-width: 1120px; margin: 0 auto; padding: 24px 16px 72px;">
+    <!-- HERO -->
+    <section
+      style="
+        border: 4px solid #000;
+        background: #CCFF00;
+        box-shadow: 10px 10px 0px 0px #000;
+        padding: 28px;
+        overflow: hidden;
+      "
+    >
+      <div style="display:grid; grid-template-columns: 1fr; gap: 18px;">
+        <div style="display:flex; align-items:center; gap:12px; flex-wrap: wrap;">
+          <span style="display:inline-block; background:#000; color:#CCFF00; font-weight:900; padding:6px 10px; border:2px solid #000;">
+            For Students U-24
+          </span>
+          <span style="display:inline-block; background:#fff; color:#111827; font-weight:900; padding:6px 10px; border:2px solid #000;">
+            Double Funnel LP
+          </span>
+        </div>
+
+        <h1 style="margin:0; font-weight: 900; letter-spacing: -0.03em; line-height: 0.92; font-size: 58px;">
+          MAKE<br>YOUR<br>
+          <span style="background:#FF3D00; color:#fff; padding: 2px 10px; border:4px solid #000; box-shadow:5px 5px 0px 0px #000; display:inline-block;">
+            MOVE.
+          </span>
+        </h1>
+
+        <div
+          style="
+            display:inline-block;
+            background:#fff;
+            border:4px solid #000;
+            box-shadow:5px 5px 0px 0px #000;
+            padding: 14px 16px;
+            max-width: 720px;
+          "
+        >
+          <p style="margin:0; font-weight: 900; font-size: 18px; line-height: 1.6;">
+            「いつか」は来ない。学歴不問。<br>
+            行動力だけの実力主義コミュニティ。
+          </p>
+        </div>
+
+        <div style="display:flex; gap:12px; flex-wrap: wrap; align-items:center;">
+          <!-- CTA (a tag instead of button) -->
+          <a
+            href="#student"
+            style="
+              text-decoration:none;
+              display:inline-block;
+              background:#000;
+              color:#fff;
+              font-weight:900;
+              font-size:18px;
+              padding:14px 18px;
+              border:4px solid #fff;
+              box-shadow:5px 5px 0px 0px #000;
+            "
+          >
+            JOIN (STUDENT) →
+          </a>
+
+          <a
+            href="#company"
+            style="
+              text-decoration:none;
+              display:inline-block;
+              background:#fff;
+              color:#111827;
+              font-weight:900;
+              font-size:18px;
+              padding:14px 18px;
+              border:4px solid #000;
+              box-shadow:5px 5px 0px 0px #000;
+            "
+          >
+            FOR COMPANY →
+          </a>
+        </div>
+
+        <!-- Visual -->
+        <div style="margin-top: 10px; display:grid; grid-template-columns: 1fr; gap: 12px;">
+          <div style="position: relative; border:4px solid #000; background:#fff; overflow:hidden;">
+            <img
+              src="https://source.unsplash.com/1600x900/?futuristic%20city,technology,neon"
+              alt="STAC Visual"
+              style="width:100%; height: 320px; object-fit: cover; display:block;"
+              loading="lazy"
+              referrerpolicy="no-referrer"
+            >
+            <div style="position:absolute; left:14px; bottom:14px;">
+              <span style="display:inline-block; background:#000; color:#CCFF00; font-weight:900; padding:8px 10px; border:2px solid #fff;">
+                ACTION OVER TALK
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Mode Switcher (NO JS): details/summary -->
+    <section style="margin-top: 22px;">
+      <details
+        open
+        style="
+          border:4px solid #000;
+          background:#fff;
+          box-shadow:5px 5px 0px 0px #000;
+          padding: 14px 14px;
+        "
+      >
+        <summary style="cursor:pointer; font-weight: 900; font-size: 16px;">
+          モード切替（クリックで開閉）｜Student / Company
+        </summary>
+        <div style="margin-top: 12px; display:flex; gap:10px; flex-wrap: wrap;">
+          <a href="#student" style="text-decoration:none; font-weight:900; padding:10px 14px; border:4px solid #000; background:#FF3D00; color:#fff; box-shadow:5px 5px 0px 0px #000;">
+            Studentへ移動
+          </a>
+          <a href="#company" style="text-decoration:none; font-weight:900; padding:10px 14px; border:4px solid #000; background:#0044FF; color:#fff; box-shadow:5px 5px 0px 0px #000;">
+            Companyへ移動
+          </a>
+        </div>
+        <p style="margin: 12px 0 0; font-size: 13px; opacity: 0.75; line-height: 1.7;">
+          ※WordPress.com制限により、Three.js / Tailwind / Lucide / カスタムカーソル / アニメーションはこのHTML内では実装できません。
+        </p>
+      </details>
+    </section>
+
+    <!-- BENTO GRID -->
+    <section style="margin-top: 26px;">
+      <div style="display:grid; grid-template-columns: 1fr; gap: 16px;">
+        <!-- STUDENT -->
+        <section id="student" style="border:4px solid #000; background:#FFFFFF; box-shadow:10px 10px 0px 0px #000; padding:22px;">
+          <div style="display:flex; align-items:flex-end; justify-content:space-between; gap:12px; flex-wrap:wrap;">
+            <h2 style="margin:0; font-size: 34px; font-weight: 900; letter-spacing:-0.03em;">
+              STUDENT
+            </h2>
+            <span style="display:inline-block; background:#FF3D00; color:#fff; font-weight: 900; padding:8px 10px; border:4px solid #000;">
+              “プロアスリートへの登竜門”
+            </span>
+          </div>
+
+          <p style="margin:14px 0 0; font-weight: 800; font-size: 16px; line-height: 1.9;">
+            「聞いて満足」で終わらせない。STACは<strong>動いた人だけ</strong>が上に上がる。
+            学歴より、行動ログ。
+          </p>
+
+          <!-- System cards -->
+          <div style="margin-top: 16px; display:grid; grid-template-columns: 1fr; gap: 12px;">
+            <div style="border:4px solid #000; background:#F7F7F7; padding:14px; box-shadow:5px 5px 0px 0px #000;">
+              <h3 style="margin:0; font-weight: 900; font-size: 20px;">Problem</h3>
+              <p style="margin:8px 0 0; line-height:1.8;">
+                セミナーで「いい話」を聞いて終わっていない？多くの場で学生はListener（聞く側）で止まる。
+              </p>
+            </div>
+
+            <div style="border:4px solid #000; background:#CCFF00; padding:14px; box-shadow:5px 5px 0px 0px #000;">
+              <h3 style="margin:0; font-weight: 900; font-size: 20px;">Solution</h3>
+              <p style="margin:8px 0 0; line-height:1.8; font-weight: 800;">
+                STACは「聞く」ではなく「動く」場所。行動ログが積み上がるほど、接点とチャンスが増える。
+              </p>
+            </div>
+
+            <div style="border:4px solid #000; background:#000; color:#fff; padding:14px; box-shadow:5px 5px 0px 0px #000;">
+              <h3 style="margin:0; font-weight: 900; font-size: 20px; color:#CCFF00;">Partner昇格条件</h3>
+              <p style="margin:8px 0 0; line-height:1.8;">
+                学生<strong>5名</strong>を招待し、<strong>2週間</strong>定着させる。<br>
+                → 巻き込み力・継続力が実証され、ステージが変わる。
+              </p>
+            </div>
+          </div>
+
+          <!-- Student CTA -->
+          <div style="margin-top: 16px; display:flex; gap:12px; flex-wrap:wrap;">
+            <a
+              href="YOUR_DISCORD_OR_LINE_URL_HERE"
+              style="
+                text-decoration:none;
+                display:inline-block;
+                background:#000;
+                color:#fff;
+                font-weight: 900;
+                padding:14px 16px;
+                border:4px solid #FF3D00;
+                box-shadow:5px 5px 0px 0px #000;
+              "
+            >
+              Discord/LINEで無料エントリー →
+            </a>
+
+            <a
+              href="#trust"
+              style="
+                text-decoration:none;
+                display:inline-block;
+                background:#fff;
+                color:#111827;
+                font-weight: 900;
+                padding:14px 16px;
+                border:4px solid #000;
+                box-shadow:5px 5px 0px 0px #000;
+              "
+            >
+              安心設計を見る →
+            </a>
+          </div>
+
+          <!-- Image -->
+          <div style="margin-top: 16px; border:4px solid #000; background:#fff; overflow:hidden;">
+            <img
+              src="https://source.unsplash.com/1600x900/?sneaker,technology,neon"
+              alt="Student Visual"
+              style="width:100%; height: 260px; object-fit: cover; display:block;"
+              loading="lazy"
+              referrerpolicy="no-referrer"
+            >
+          </div>
+        </section>
+
+        <!-- COMPANY -->
+        <section id="company" style="border:4px solid #000; background:#0044FF; color:#fff; box-shadow:10px 10px 0px 0px #000; padding:22px;">
+          <div style="display:flex; align-items:flex-end; justify-content:space-between; gap:12px; flex-wrap:wrap;">
+            <h2 style="margin:0; font-size: 34px; font-weight: 900; letter-spacing:-0.03em;">
+              COMPANY
+            </h2>
+            <span style="display:inline-block; background:#FFFFFF; color:#111827; font-weight: 900; padding:8px 10px; border:4px solid #000;">
+              “採用の自動フィルタリング”
+            </span>
+          </div>
+
+          <p style="margin:14px 0 0; font-weight: 800; font-size: 16px; line-height: 1.9;">
+            採用率を追うな。<strong>行動で選別された母集団</strong>を持て。<br>
+            広告費ゼロ・書類選考不要。面接で見抜けない力を仕組みで担保。
+          </p>
+
+          <div style="margin-top: 16px; display:grid; grid-template-columns: 1fr; gap: 12px;">
+            <div style="border:4px solid #000; background:#FFFFFF; color:#111827; padding:14px; box-shadow:5px 5px 0px 0px #000;">
+              <h3 style="margin:0; font-weight: 900; font-size: 20px;">Why STAC Works</h3>
+              <p style="margin:8px 0 0; line-height:1.8;">
+                Partner条件：招待5名 × 2週間定着。<br>
+                → 「巻き込み力」「継続力」が実証された学生だけにアプローチ可能。
+              </p>
+            </div>
+
+            <div style="border:4px solid #000; background:#000; color:#fff; padding:14px; box-shadow:5px 5px 0px 0px #000;">
+              <h3 style="margin:0; font-weight: 900; font-size: 20px; color:#CCFF00;">ROI / Merit</h3>
+              <ul style="margin:10px 0 0; padding-left: 18px; line-height: 1.9; font-weight: 800;">
+                <li>採用コスト削減（広告費・紹介料を圧縮）</li>
+                <li>入社前育成（Onboarding）</li>
+                <li>定着率向上（中長期採用）</li>
+              </ul>
+            </div>
+          </div>
+
+          <div style="margin-top: 16px; display:flex; gap:12px; flex-wrap:wrap;">
+            <a
+              href="YOUR_OWNER_DECK_URL_HERE"
+              style="
+                text-decoration:none;
+                display:inline-block;
+                background:#FFFFFF;
+                color:#111827;
+                font-weight: 900;
+                padding:14px 16px;
+                border:4px solid #000;
+                box-shadow:5px 5px 0px 0px #000;
+              "
+            >
+              導入資料ダウンロード →
+            </a>
+
+            <a
+              href="#contact"
+              style="
+                text-decoration:none;
+                display:inline-block;
+                background:#FF3D00;
+                color:#fff;
+                font-weight: 900;
+                padding:14px 16px;
+                border:4px solid #000;
+                box-shadow:5px 5px 0px 0px #000;
+              "
+            >
+              お問い合わせ →
+            </a>
+          </div>
+
+          <div style="margin-top: 16px; border:4px solid #000; background:#fff; overflow:hidden;">
+            <img
+              src="https://source.unsplash.com/1600x900/?technology,office,futuristic%20city"
+              alt="Company Visual"
+              style="width:100%; height: 260px; object-fit: cover; display:block;"
+              loading="lazy"
+              referrerpolicy="no-referrer"
+            >
+          </div>
+        </section>
+
+        <!-- TRUST -->
+        <section id="trust" style="border:4px solid #000; background:#fff; box-shadow:10px 10px 0px 0px #000; padding:22px;">
+          <h2 style="margin:0; font-size: 28px; font-weight: 900; letter-spacing:-0.02em;">TRUST & SAFETY</h2>
+          <p style="margin:12px 0 0; line-height:1.9; font-weight: 800;">
+            学生が安全に挑戦できる土台がないと、熱量は続かない。STACは「余計な不安」を排除する。
+          </p>
+
+          <div style="margin-top: 14px; display:grid; grid-template-columns: 1fr; gap: 12px;">
+            <div style="border:4px solid #000; background:#F7F7F7; padding:14px; box-shadow:5px 5px 0px 0px #000;">
+              <h3 style="margin:0; font-weight: 900;">完全無料</h3>
+              <p style="margin:8px 0 0; line-height:1.8;">参加費ゼロ。挑戦のハードルを下げる。</p>
+            </div>
+            <div style="border:4px solid #000; background:#F7F7F7; padding:14px; box-shadow:5px 5px 0px 0px #000;">
+              <h3 style="margin:0; font-weight: 900;">金銭授受禁止</h3>
+              <p style="margin:8px 0 0; line-height:1.8;">投資・勧誘・マルチ等の金銭トラブルを排除。</p>
+            </div>
+            <div style="border:4px solid #000; background:#F7F7F7; padding:14px; box-shadow:5px 5px 0px 0px #000;">
+              <h3 style="margin:0; font-weight: 900;">退会自由</h3>
+              <p style="margin:8px 0 0; line-height:1.8;">いつでも自由に抜けられる。</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section id="contact" style="border:4px solid #000; background:#000; color:#fff; box-shadow:10px 10px 0px 0px #000; padding:22px;">
+          <h2 style="margin:0; font-size: 28px; font-weight: 900; letter-spacing:-0.02em; color:#CCFF00;">CONTACT</h2>
+          <p style="margin:12px 0 0; line-height:1.9; font-weight: 800;">
+            フォームは WordPress のフォームブロック / 外部フォーム埋め込み（URL遷移）で運用してください。
+          </p>
+
+          <div style="margin-top: 14px; display:flex; gap:12px; flex-wrap:wrap;">
+            <a
+              href="YOUR_CONTACT_URL_HERE"
+              style="
+                text-decoration:none;
+                display:inline-block;
+                background:#CCFF00;
+                color:#111827;
+                font-weight: 900;
+                padding:14px 16px;
+                border:4px solid #fff;
+                box-shadow:5px 5px 0px 0px #000;
+              "
+            >
+              お問い合わせフォームへ →
+            </a>
+            <a
+              href="#top"
+              style="
+                text-decoration:none;
+                display:inline-block;
+                background:#fff;
+                color:#111827;
+                font-weight: 900;
+                padding:14px 16px;
+                border:4px solid #fff;
+                box-shadow:5px 5px 0px 0px #000;
+              "
+            >
+              TOPへ戻る →
+            </a>
+          </div>
+        </section>
+
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer style="margin-top: 18px; padding-top: 18px;">
+      <div style="border-top: 4px solid #000; padding-top: 16px; display:flex; justify-content:space-between; gap: 12px; flex-wrap: wrap;">
+        <div style="font-weight: 900;">STAC</div>
+        <div style="font-size: 12px; opacity: 0.75;">© STAC. All rights reserved.</div>
+      </div>
+    </footer>
+  </div>
+</div>
